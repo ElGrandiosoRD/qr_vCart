@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Formulario de Contacto - QR</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Librería QR -->
+  <script src="https://cdn.jsdelivr.net/npm/qrcodejs/qrcode.min.js"></script>
+  <script src="qr.js" defer></script>
+</head>
+
+<body>
+
+  <div class="container">
+    <h2>Formulario de Contacto → QR (vCard)</h2>
+
+    <form id="contactForm">
+
+      <h3>Información Personal</h3>
+      <input type="text" id="nombre" placeholder="Nombre" required>
+      <input type="text" id="apellido" placeholder="Apellido" required>
+      <input type="tel" id="telefono" placeholder="Teléfono" required>
+      <input type="email" id="email" placeholder="Correo electrónico">
+      <input type="text" id="direccion" placeholder="Dirección">
+
+      <h3>Información Laboral</h3>
+      <input type="text" id="empresa" placeholder="Empresa">
+      <input type="text" id="cargo" placeholder="Cargo">
+      <input type="text" id="sitioWeb" placeholder="Sitio web / URL">
+
+      <h3>Fechas importantes</h3>
+      <label>Cumpleaños</label>
+      <input type="date" id="cumple">
+      <label>Aniversario</label>
+      <input type="date" id="aniversario">
+
+      <h3>Relaciones</h3>
+      <input type="text" id="relacion" placeholder="Ej: Esposo(a), hijo, jefe">
+
+      <h3>Grupos</h3>
+      <input type="text" id="grupos" placeholder="Ej: Familia, Trabajo, Amigos">
+
+      <h3>Tono de llamada</h3>
+      <input type="text" id="tono" placeholder="Nombre del tono (no todos los teléfonos lo aceptan)">
+
+      <h3>Notas</h3>
+      <textarea id="nota" placeholder="Notas adicionales"></textarea>
+
+      <button type="submit">Generar QR</button>
+    </form>
+
+    <div id="qrcode">
+      <p style="color:#666">El QR aparecerá aquí</p>
+    </div>
+  </div>
+
+</body>
+
+</html>
